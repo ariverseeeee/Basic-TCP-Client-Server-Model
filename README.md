@@ -1,18 +1,17 @@
-# 🧮 Modular Calculator
+# 💻 Basic TCP Client-Server Model
 
-**A basic level modular calculator with simple functions and exception-handling**
+**A basic tcp client-server model based on python socket module**
 
 ## ✨ Features
-- ➕ **Addition of two numbers**
-- ➖ **Subtraction of two numbers**
-- ❌ **Product of two numbers**
-- ➗ **Division of two numbers**
-- ⚠ **Demonstration of exception-handling**
+- 📃 **client-server Message transmission**
+- 📶 **Localhost tcp connection**
+- ⚠ **Handles Connection Errors**
+- 🖥 **Demonstration of client-server model**
 
 ## 🎯 Purpose
 This project is mainly for:
-- Understanding how modular programming works 
-- Practice input validation and exception-handling
-- Improve logical thinking and python programming skills
+- Understanding tcp client-server communication 
+- Learning how python interacts using python socket
+- Improve python skills and understand a client-server model
 
 ---
